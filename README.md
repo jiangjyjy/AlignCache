@@ -10,6 +10,8 @@ EasyCache-style AlignCache runners:
   ComfyUI Qwen-Image-2.1 node, trace logging, and native contract tests.
   Includes a fixed experimental T2I workflow validated on RTX 3090: median 2.28x sampling speedup and 33.47 dB PSNR on 10 image/seed pairs.
   The paper-adapted flow/CFG policy adds guided-MSE feedback, phase limits and unconditional anchor correction.
+- [`AlignCache4MiniMaxH3/`](AlignCache4MiniMaxH3/README.md): experimental
+  MiniMax-H3 text-to-video-and-audio runners (trace and accelerated modes) and ComfyUI node.
 
 ## Structure
 
